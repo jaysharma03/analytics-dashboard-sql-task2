@@ -17,7 +17,7 @@ It focuses on customer behavior, regional performance, and profitability trends.
 ## 🔗 Downloads
 
 - 📄 [SQL Queries](https://github.com/jaysharma03/analytics-dashboard-sql-task2/raw/main/sales_analysis_queries.sql)
-- 📈 [Power BI Dashboard]() 
+- 📈 [Power BI File](https://github.com/jaysharma03/analytics-dashboard-sql-task2/blob/660f35491a7f80e1b2ae95d5c1b6f12863415de9/sales_analysis_dashboard.pbix) 
 
 - 📊 *Key Attributes* : Order ID ,Order Date, Ship Date ,Customer ID, Customer Name ,Region, Segment ,Product Category ,Sales, Quantity, Discount, Profit  
 
@@ -58,7 +58,7 @@ It focuses on customer behavior, regional performance, and profitability trends.
 
 ## 📸 Dashboard Preview
 
-![Dashboard Preview](screenshots/dashboard.png)
+![Dashboard Preview](https://github.com/jaysharma03/analytics-dashboard-sql-task2/blob/660f35491a7f80e1b2ae95d5c1b6f12863415de9/sales_analysis_task2.JPG)
 
 ---
 
