@@ -31,12 +31,13 @@ It focuses on customer behavior, regional performance, and profitability trends.
 ---
 
 ## 📊 Key Insights
-- West region has highest sales  
-- Technology category has highest profit  
-- Sales peak in early months  
-- Top customers drive major revenue  
-- Consumer segment dominates sales
-
+- Total Sales: *$283K*
+- Total Profit: *$34.7K*
+- Consumer segment contributes highest revenue (~46%)
+- West region leads in sales; South underperforms
+- Sales decline observed towards year-end
+- High dependency on top customers
+  
 ---
 
 ## 📘 Learning Outcomes
